@@ -1,0 +1,66 @@
+/* ---------- GenAI StudyMate custom styles ---------- */
+
+/* Gradient hero banner */
+.hero {
+    background: linear-gradient(135deg, #6C5CE7 0%, #8E7CFF 50%, #00B4D8 100%);
+    padding: 1.8rem 2rem;
+    border-radius: 18px;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 30px rgba(108, 92, 231, 0.25);
+}
+.hero h1 { color: #fff; margin: 0 0 0.3rem 0; font-size: 2.2rem; }
+.hero p  { color: rgba(255, 255, 255, 0.92); margin: 0; font-size: 1.05rem; }
+
+/* Welcome feature cards */
+.feature-card {
+    background: #fff;
+    border: 1px solid #E6E2FF;
+    border-radius: 16px;
+    padding: 1.3rem;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.feature-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(108, 92, 231, 0.15); }
+.feature-card .icon { font-size: 2rem; }
+.feature-card h4 { margin: 0.5rem 0 0.3rem; color: #1E1B3A; }
+.feature-card p { color: #5A5670; font-size: 0.93rem; margin: 0; }
+
+/* Source excerpt boxes */
+.excerpt {
+    background: #F6F4FF;
+    border-left: 4px solid #6C5CE7;
+    border-radius: 8px;
+    padding: 0.7rem 0.9rem;
+    margin: 0.3rem 0 0.9rem;
+    font-size: 0.88rem;
+    color: #3A3654;
+}
+
+/* Hint box in empty chat */
+.hint {
+    background: #EEF9FC;
+    border: 1px dashed #00B4D8;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    color: #24516B;
+    margin-bottom: 1rem;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] { gap: 0.4rem; }
+.stTabs [data-baseweb="tab"] {
+    background: #F0EEFF;
+    border-radius: 10px 10px 0 0;
+    padding: 0.5rem 1rem;
+}
+.stTabs [aria-selected="true"] { background: #6C5CE7 !important; color: #fff !important; }
+
+/* Buttons */
+.stButton > button, .stDownloadButton > button, .stFormSubmitButton > button {
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] { background: linear-gradient(180deg, #F0EEFF 0%, #FAFAFF 100%); }

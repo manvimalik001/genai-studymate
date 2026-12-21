@@ -1,0 +1,10 @@
+# Web UI framework
+streamlit>=1.40
+# PDF text extraction
+pypdf>=5.0
+# Official Google Gen AI SDK (Gemini chat + embeddings)
+google-genai>=1.0
+# Loads variables from the .env file
+python-dotenv>=1.0
+# Fast vector math for similarity search
+numpy>=2.0

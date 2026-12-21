@@ -1,0 +1,3 @@
+# Everything the app needs, plus testing tools
+-r requirements.txt
+pytest>=8.0

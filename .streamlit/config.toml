@@ -1,0 +1,13 @@
+[theme]
+primaryColor = "#6C5CE7"
+backgroundColor = "#FAFAFF"
+secondaryBackgroundColor = "#F0EEFF"
+textColor = "#1E1B3A"
+font = "sans serif"
+
+[server]
+# Max upload size in MB (the app also enforces MAX_FILE_SIZE_MB from .env)
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
